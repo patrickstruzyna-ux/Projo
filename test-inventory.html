@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Inventory App</title>
+</head>
+<body>
+    <h1>Projo Inventory Test</h1>
+    <button id="testBtn">Test Inventory Function</button>
+    <div id="result"></div>
+    
+    <script>
+        document.getElementById('testBtn').addEventListener('click', () => {
+            const resultDiv = document.getElementById('result');
+            
+            if (typeof window.projo !== 'undefined') {
+                resultDiv.innerHTML = '<p style="color: green;">✓ window.projo is available!</p>';
+                
+                // Test basic functionality
+                if (typeof window.projo.onStatus === 'function') {
+                    resultDiv.innerHTML += '<p style="color: green;">✓ onStatus function is available!</p>';
+                } else {
+                    resultDiv.innerHTML += '<p style="color: red;">✗ onStatus function is missing!</p>';
+                }
+                
+                if (typeof window.projo.startInventory === 'function') {
+                    resultDiv.innerHTML += '<p style="color: green;">✓ startInventory function is available!</p>';
+                } else {
+                    resultDiv.innerHTML += '<p style="color: red;">✗ startInventory function is missing!</p>';
+                }
+            } else {
+                resultDiv.innerHTML = '<p style="color: red;">✗ window.projo is not available!</p>';
+            }
+        });
+    </script>
+</body>
+</html>

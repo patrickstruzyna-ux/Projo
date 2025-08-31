@@ -1,0 +1,1 @@
+crush run "Analysiere dieses Projekt und erstelle eine projo.md Datei mit: 1. Projektanforderungen 2. Beschreibung/Funktionalität 3. Status/Todos 4. Was noch zu tun ist 5. Fortschritt in Prozent (0-100)"

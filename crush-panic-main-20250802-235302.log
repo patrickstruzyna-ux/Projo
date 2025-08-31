@@ -1,0 +1,31 @@
+Panic in main: runtime error: slice bounds out of range [69:5]
+
+Time: 2025-08-02T23:53:02+02:00
+
+Stack Trace:
+goroutine 1 [running]:
+runtime/debug.Stack()
+	C:/Program Files/Go/src/runtime/debug/stack.go:26 +0x5e
+github.com/charmbracelet/crush/internal/log.RecoverPanic({0x21ac6ae, 0x4}, 0x25a67a0)
+	C:/Users/user/go/pkg/mod/github.com/charmbracelet/crush@v0.2.1/internal/log/log.go:62 +0x238
+panic({0x20661e0?, 0xc000304db0?})
+	C:/Program Files/Go/src/runtime/panic.go:792 +0x132
+github.com/charmbracelet/crush/internal/app.(*App).RunNonInteractive(0xc0005c4000, {0x286fcc8, 0xc00036efc0}, {0xc00003e230, 0x47}, 0x1)
+	C:/Users/user/go/pkg/mod/github.com/charmbracelet/crush@v0.2.1/internal/app/app.go:186 +0xeae
+github.com/charmbracelet/crush/internal/cmd.init.func3(0x3828de0, {0xc00041ce20, 0x1, 0x2})
+	C:/Users/user/go/pkg/mod/github.com/charmbracelet/crush@v0.2.1/internal/cmd/run.go:52 +0x26e
+github.com/spf13/cobra.(*Command).execute(0x3828de0, {0xc00041ce00, 0x2, 0x2})
+	C:/Users/user/go/pkg/mod/github.com/spf13/cobra@v1.9.1/command.go:1015 +0xaaa
+github.com/spf13/cobra.(*Command).ExecuteC(0x3828b20)
+	C:/Users/user/go/pkg/mod/github.com/spf13/cobra@v1.9.1/command.go:1148 +0x46f
+github.com/spf13/cobra.(*Command).Execute(...)
+	C:/Users/user/go/pkg/mod/github.com/spf13/cobra@v1.9.1/command.go:1071
+github.com/spf13/cobra.(*Command).ExecuteContext(...)
+	C:/Users/user/go/pkg/mod/github.com/spf13/cobra@v1.9.1/command.go:1064
+github.com/charmbracelet/fang.Execute({0x286f420, 0x38bbbe0}, 0x3828b20, {0xc00061fed0, 0x2, 0xd?})
+	C:/Users/user/go/pkg/mod/github.com/charmbracelet/fang@v0.3.1-0.20250711140230-d5ebb8c1d674/fang.go:169 +0x372
+github.com/charmbracelet/crush/internal/cmd.Execute()
+	C:/Users/user/go/pkg/mod/github.com/charmbracelet/crush@v0.2.1/internal/cmd/root.go:83 +0xd3
+main.main()
+	C:/Users/user/go/pkg/mod/github.com/charmbracelet/crush@v0.2.1/main.go:30 +0x6c
+

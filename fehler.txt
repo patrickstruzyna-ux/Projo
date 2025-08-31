@@ -1,0 +1,77 @@
+Z:\Projo>npm run dev
+
+> projo-inventory-app@0.1.0 dev
+> npm-run-all -p dev:renderer dev:main
+
+
+> projo-inventory-app@0.1.0 dev:renderer
+> webpack serve --config webpack.renderer.config.ts --mode development
+
+
+> projo-inventory-app@0.1.0 dev:main
+> ts-node --transpile-only scripts/dev-main.ts
+
+<i> [webpack-dev-server] Project is running at:
+<i> [webpack-dev-server] Loopback: http://localhost:5173/, http://[::1]:5173/
+<i> [webpack-dev-server] On Your Network (IPv4): http://10.5.0.2:5173/
+<i> [webpack-dev-server] Content not from webpack is served from 'Z:\Projo\.webpack\renderer' directory
+<i> [webpack-dev-server] 404s will fallback to '/index.html'
+[dev] Renderer URL: http://localhost:5173
+<i> [webpack-dev-server] Project is running at:
+<i> [webpack-dev-server] Loopback: http://localhost:8080/, http://[::1]:8080/
+<i> [webpack-dev-server] On Your Network (IPv4): http://10.5.0.2:8080/
+<i> [webpack-dev-server] Content not from webpack is served from 'Z:\Projo\public' directory
+[dev] Preload rebuilt -> relaunching Electron
+asset preload.js 4.72 KiB [compared for emit] (name: preload) 1 related asset
+runtime modules 937 bytes 4 modules
+built modules 845 bytes [built]
+  ./src/preload/preload.ts 803 bytes [built] [code generated]
+  external "electron" 42 bytes [built] [code generated]
+webpack 5.101.0 compiled successfully in 1504 ms
+asset app.js 1.39 MiB [emitted] (name: app) 1 related asset
+asset index.html 440 bytes [emitted]
+runtime modules 28.1 KiB 13 modules
+modules by path ./node_modules/ 1.32 MiB
+  modules by path ./node_modules/webpack-dev-server/client/ 84.8 KiB 8 modules
+  modules by path ./node_modules/webpack/hot/*.js 5.17 KiB 4 modules
+  modules by path ./node_modules/react/ 128 KiB 4 modules
+  modules by path ./node_modules/react-dom/ 1010 KiB
+    ./node_modules/react-dom/client.js 619 bytes [built] [code generated]
+    + 2 modules
+  modules by path ./node_modules/scheduler/ 17.3 KiB
+    ./node_modules/scheduler/index.js 198 bytes [built] [code generated]
+    ./node_modules/scheduler/cjs/scheduler.development.js 17.1 KiB [built] [code generated]
+  ./node_modules/marked/lib/marked.esm.js 88.1 KiB [built] [code generated]
+  ./node_modules/events/events.js 14.5 KiB [built] [code generated]
+  ./node_modules/ansi-html-community/index.js 4.16 KiB [built] [code generated]
+./src/renderer/index.tsx 13.1 KiB [built] [code generated]
+webpack 5.101.0 compiled successfully in 1716 ms
+asset app.js 1.39 MiB [emitted] (name: app) 1 related asset
+asset index.html 440 bytes [emitted]
+runtime modules 28.1 KiB 13 modules
+modules by path ./node_modules/ 1.32 MiB
+  modules by path ./node_modules/webpack-dev-server/client/ 84.8 KiB 8 modules
+  modules by path ./node_modules/webpack/hot/*.js 5.17 KiB 4 modules
+  modules by path ./node_modules/react/ 128 KiB 4 modules
+  modules by path ./node_modules/react-dom/ 1010 KiB
+    ./node_modules/react-dom/client.js 619 bytes [built] [code generated]
+    + 2 modules
+  modules by path ./node_modules/scheduler/ 17.3 KiB
+    ./node_modules/scheduler/index.js 198 bytes [built] [code generated]
+    ./node_modules/scheduler/cjs/scheduler.development.js 17.1 KiB [built] [code generated]
+  ./node_modules/marked/lib/marked.esm.js 88.1 KiB [built] [code generated]
+  ./node_modules/events/events.js 14.5 KiB [built] [code generated]
+  ./node_modules/ansi-html-community/index.js 4.16 KiB [built] [code generated]
+./src/renderer/index.tsx 13.1 KiB [built] [code generated]
+webpack 5.101.0 compiled successfully in 2742 ms
+asset index.js 206 KiB [compared for emit] (name: index) 1 related asset
+webpack 5.101.0 compiled successfully in 2846 ms
+[dev] Initial main build complete -> launching Electron
+[dev] Electron exited with code 1
+
+[main] BrowserWindow icon resolved: (omitted)
+[21464:0803/110508.554:INFO:CONSOLE(39240)] "[webpack-dev-server] Server started: Hot Module Replacement enabled, Live Reloading enabled, Progress disabled, Overlay enabled.", source: http://localhost:5173/app.js (39240)
+[21464:0803/110508.556:INFO:CONSOLE(40599)] "[HMR] Waiting for update signal from WDS...", source: http://localhost:5173/app.js (40599)
+[21464:0803/110508.570:INFO:CONSOLE(33060)] "%cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold", source: http://localhost:5173/app.js (33060)
+Renderer process launch-failed - see https://www.electronjs.org/docs/tutorial/application-debugging for potential debugging information.
+Renderer process launch-failed - see https://www.electronjs.org/docs/tutorial/application-debugging for potential debugging information.
